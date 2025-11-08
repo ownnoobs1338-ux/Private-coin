@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Private Coin — Send Your Privates</title>
+<meta name="description" content="Private Coin — anonymous memecoin. Send your Privates anywhere, anytime." />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0a'/><text x='50' y='58' font-size='48' text-anchor='middle' fill='%23a0f'/></svg>">
+<style>
+:root{
+--bg:#030319;
+--card:#0b0b14;
+--accent1:#00f0c6;
+--accent2:#9b6bff;
+--muted:#9aa0b1;
+--glass: rgba(255,255,255,0.03);
+--radius:18px;
+font-family: Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0;background:radial-gradient(1000px 400px at 10% 10%, rgba(155,107,255,0.08), transparent), radial-gradient(800px 300px at 90% 90%, rgba(0,240,198,0.06), transparent), var(--bg);color:#e6eef8}
+a{color:var(--accent1);text-decoration:none}
+.wrap{max-width:1100px;margin:40px auto;padding:28px}
+
+
+/* Header / nav */
+header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;gap:12px;align-items:center}
+.logo{width:62px;height:62px;border-radius:14px;background:linear-gradient(135deg,var(--accent2),var(--accent1));display:flex;align-items:center;justify-content:center;box-shadow:0 8px 30px rgba(0,0,0,0.6);font-weight:800;color:#021}
+.brand h1{margin:0;font-size:20px;letter-spacing:0.6px}
+.tagline{font-size:12px;color:var(--muted)}
+nav a{color:var(--muted);margin-left:18px;font-size:14px}
+
+
+/* Hero */
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;margin-top:26px}
+.panel{background:linear-gradient(180deg, rgba(255,255,255,0.02), transparent);border-radius:var(--radius);padding:28px;backdrop-filter:blur(6px);box-shadow:0 6px 30px rgba(10,8,18,0.6)}
+.hero-left h2{margin:0;font-size:40px}
+.hero-left p.lead{color:var(--muted);margin-top:14px;line-height:1.5}
+.cta-row{display:flex;gap:12px;margin-top:18px}
+.btn{padding:12px 18px;border-radius:12px;font-weight:700;border:0;cursor:pointer}
+.btn-primary{background:linear-gradient(90deg,var(--accent1),var(--accent2));color:#031014}
+.btn-ghost{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--muted)}
+
+
+/* Right card */
+.stats{display:flex;flex-direction:column;gap:12px}
+.stat{padding:14px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.015), transparent)}
+.stat strong{display:block;font-size:18px}
+.stat span{color:var(--muted);font-size:13px}
+
+
+/* Sections */
+section{margin-top:26px}
+h3{margin:0 0 12px 0}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.code{background:rgba(0,0,0,0.25);padding:14px;border-radius:10px;font-family:monospace;word-break:break-all}
+
+
+footer{margin-top:40px;padding:18px;border-radius:12px;background:linear-gradient(180deg, rgba(255,255,255,0.01), transparent);display:flex;justify-content:space-between;align-items:center}
+
+
+/* Responsive */
+@media (max-width:900px){
+.hero{grid-template-columns:1fr;}
+.wrap{margin:18px}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<div class="brand">
+<div class="logo">PC</div>
+<div>
+<h1>Private Coin</h1>
+<div class="tagline">Privacy-first memecoin • "Privates" delivered anonymously</div>
+</div>
+</div>
+<nav>
+<a href="#what">What is Private Coin?</a>
+<a href="#buy">How to buy</a>
+<a href="#roadmap">Roadmap</a>
